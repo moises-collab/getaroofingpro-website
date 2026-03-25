@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Block admin and utility paths
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+Disallow: /*.json$
+
+# Sitemaps
+Sitemap: https://getaroofingpro.com/sitemap.xml
+
+# Crawl-delay for bots
+Crawl-delay: 1
