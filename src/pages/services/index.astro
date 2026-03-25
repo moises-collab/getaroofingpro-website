@@ -1,0 +1,54 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/global.css';
+
+const services = [
+  { slug: 'storm-damage', title: 'Storm Damage Repair', desc: 'Severe storms can cause significant damage to your roof that isn\'t always visible from the ground. Wind, hail, and flying debris can compromise your roof\'s integrity, leading to leaks, structural damage, and costly interior repairs if left unaddressed.' },
+  { slug: 'roof-replacement', title: 'Roof Replacement', desc: 'When your roof has reached the end of its useful life — or has sustained damage beyond repair — a full roof replacement is the most cost-effective long-term solution. In most storm-damage cases, your insurance covers the full cost.' },
+  { slug: 'hail-damage', title: 'Hail Damage Repair', desc: 'Hail damage is one of the most common — and most misunderstood — causes of roof damage in the Midwest. Unlike storm damage that\'s immediately visible, hail impact can compromise your roof\'s integrity in ways that aren\'t obvious until leaks appear months later.' },
+  { slug: 'roof-leak-repair', title: 'Roof Leak Repair', desc: 'A roof leak is never a minor inconvenience. Water infiltration can damage insulation, drywall, flooring, and even structural components within hours. We offer same-day emergency response across the Midwest.' },
+  { slug: 'insurance-claims', title: 'Insurance Claim Help', desc: 'Navigating a homeowner\'s insurance claim for roof damage is stressful. Insurance companies have teams of adjusters trained to minimize payouts. We level the playing field — 98% of our claims are approved.' },
+  { slug: 'free-inspections', title: 'Free Roof Inspections', desc: '100% free, no-obligation roof inspections by licensed professionals. We give you an honest assessment of your roof\'s condition and whether storm damage may entitle you to a free replacement.' },
+];
+---
+
+<Layout
+  title="Midwest Roofing Services | Best Roofing Pros"
+  description="Storm damage repair, roof replacement, hail damage, leak repair, and insurance claim help across the Midwest. Free inspections. GAF Master Elite certified. Call 877-513-4946."
+  canonical="https://www.getaroofingpro.com/services/"
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><span>Services</span>
+      </nav>
+      <h1>Our Roofing Services</h1>
+      <p>From emergency leak repair to full insurance-covered replacements — we handle every aspect of your roofing project across the Midwest.</p>
+    </div>
+  </section>
+
+  <section style="padding:5rem 0;background:var(--white);">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;">
+        {services.map(s => (
+          <a href={`/services/${s.slug}/`} style="background:var(--light-gray);padding:2.5rem;display:block;border-bottom:3px solid transparent;transition:border-color 0.2s;" onmouseover="this.style.borderColor='#c0392b'" onmouseout="this.style.borderColor='transparent'">
+            <h2 style="font-size:1rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:0.75rem;color:var(--dark);">{s.title}</h2>
+            <p style="font-size:0.9rem;color:var(--gray);line-height:1.7;margin-bottom:1rem;">{s.desc}</p>
+            <span style="font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--red);">Learn More →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Get Your Free Roof Inspection</h2>
+      <p>Licensed professionals. No obligation. Serving the Midwest since 2005.</p>
+      <div class="btn-group">
+        <a href="tel:8775134946" class="btn btn-red">Call 877-513-4946</a>
+        <a href="/book-inspection/" class="btn btn-outline">Schedule Online</a>
+      </div>
+    </div>
+  </section>
+</Layout>

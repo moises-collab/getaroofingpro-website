@@ -1,0 +1,62 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/global.css';
+---
+<Layout
+  title="Storm Damage Roof Repair | Best Roofing Pros"
+  description="Professional storm damage roof repair across the Midwest. Free inspection, insurance claim assistance, 98% approval rate. Same-day response available. Call 877-513-4946."
+  canonical="https://www.getaroofingpro.com/services/storm-damage/"
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/services/">Services</a><span>/</span><span>Storm Damage Repair</span></nav>
+      <h1>Storm Damage Roof Repair</h1>
+      <p>Don't wait. Storm damage worsens with every rain. We inspect, document, and fight your insurance claim — at no cost to you.</p>
+      <a href="tel:8775134946" class="btn btn-red">Call 877-513-4946</a>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:4rem;align-items:start;">
+        <div>
+          <h2>Schedule Your Free Storm Damage Inspection</h2>
+          <h3>Expert Storm Damage Assessment</h3>
+          <p>Severe storms can cause significant damage to your roof that isn't always visible from the ground. Wind, hail, and flying debris can compromise your roof's integrity, leading to leaks, structural damage, and costly interior repairs if left unaddressed.</p>
+          <p>Best Roofing Pros specializes in storm damage assessment and repair across the Midwest, with a proven track record of getting insurance claims approved.</p>
+
+          <div class="features-grid" style="margin-top:2rem;">
+            <div class="feature-item"><div class="feature-icon">✓</div><div class="feature-text"><h4>Free Storm Damage Inspection</h4><p>Licensed inspector examines every inch of your roof at no charge.</p></div></div>
+            <div class="feature-item"><div class="feature-icon">✓</div><div class="feature-text"><h4>Insurance Claim Documentation</h4><p>We document all damage with photos and reports your insurer requires.</p></div></div>
+            <div class="feature-item"><div class="feature-icon">✓</div><div class="feature-text"><h4>Adjuster Meetings</h4><p>We attend your insurance adjuster meeting and advocate for maximum payout.</p></div></div>
+            <div class="feature-item"><div class="feature-icon">✓</div><div class="feature-text"><h4>Emergency Tarping</h4><p>Same-day emergency tarping to prevent further interior damage.</p></div></div>
+            <div class="feature-item"><div class="feature-icon">✓</div><div class="feature-text"><h4>Premium Installation</h4><p>GAF, Owens Corning, and CertainTeed materials with manufacturer warranties.</p></div></div>
+            <div class="feature-item"><div class="feature-icon">✓</div><div class="feature-text"><h4>98% Claims Approved</h4><p>We've processed 3,200+ claims with industry-leading success rates.</p></div></div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <h3 style="font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:1.5rem;">Free Storm Damage Inspection</h3>
+          <form name="storm-damage" method="POST" data-netlify="true" action="/thank-you">
+            <input type="hidden" name="form-name" value="storm-damage" />
+            <div class="form-group"><label>Full Name</label><input type="text" name="name" placeholder="John Smith" required /></div>
+            <div class="form-group"><label>Phone Number</label><input type="tel" name="phone" placeholder="(555) 000-0000" required /></div>
+            <div class="form-group"><label>Email Address</label><input type="email" name="email" placeholder="john@example.com" required /></div>
+            <div class="form-group"><label>Message</label><textarea name="message" placeholder="Describe the storm damage..."></textarea></div>
+            <button type="submit" class="btn btn-red" style="width:100%;">Request Free Inspection</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Storm Damage? Don't Wait.</h2>
+      <p>Every day you wait, damage can worsen. Call now for same-day response.</p>
+      <div class="btn-group">
+        <a href="tel:8775134946" class="btn btn-red">Call 877-513-4946</a>
+        <a href="/book-inspection/" class="btn btn-outline">Schedule Inspection</a>
+      </div>
+    </div>
+  </section>
+</Layout>

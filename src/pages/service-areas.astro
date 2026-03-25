@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/global.css';
+
+const states = [
+  { name: 'Missouri', slug: 'missouri', cities: ['St. Louis', 'Kansas City', 'Springfield', 'Columbia', 'Chesterfield', 'St. Charles', 'O\'Fallon', 'Lee\'s Summit', 'Independence', 'Jefferson City'] },
+  { name: 'Illinois', slug: 'illinois', cities: ['Chicago', 'Naperville', 'Aurora', 'Joliet', 'Schaumburg', 'Rockford', 'Bolingbrook', 'Peoria', 'Elgin', 'Waukegan'] },
+  { name: 'Kansas', slug: 'kansas', cities: ['Wichita', 'Overland Park', 'Kansas City', 'Olathe', 'Topeka', 'Lawrence', 'Shawnee', 'Manhattan', 'Lenexa', 'Salina'] },
+  { name: 'Wisconsin', slug: 'wisconsin', cities: ['Milwaukee', 'Madison', 'Green Bay', 'Kenosha', 'Racine', 'Appleton', 'Waukesha', 'Oshkosh', 'Eau Claire', 'Janesville'] },
+  { name: 'Minnesota', slug: 'minnesota', cities: ['Minneapolis', 'St. Paul', 'Rochester', 'Duluth', 'Bloomington', 'Brooklyn Park', 'Plymouth', 'Maple Grove', 'Woodbury', 'Eagan'] },
+  { name: 'Iowa', slug: 'iowa', cities: ['Des Moines', 'Cedar Rapids', 'Davenport', 'Sioux City', 'Iowa City', 'Waterloo', 'Council Bluffs', 'Ames', 'Dubuque', 'West Des Moines'] },
+  { name: 'Nebraska', slug: 'nebraska', cities: ['Omaha', 'Lincoln', 'Bellevue', 'Grand Island', 'Kearney', 'Fremont', 'Hastings', 'North Platte', 'Norfolk', 'Columbus'] },
+];
+---
+<Layout
+  title="Roofing Service Areas | Best Roofing Pros"
+  description="Best Roofing Pros serves homeowners across the Midwest including Missouri, Illinois, Kansas, Wisconsin, Minnesota, Iowa, and Nebraska. Free inspections available."
+  canonical="https://www.getaroofingpro.com/service-areas/"
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Service Areas</span></nav>
+      <h1>Our Service Areas</h1>
+      <p>Best Roofing Pros serves homeowners across 7 Midwest states with licensed, bonded, and insured roofing professionals.</p>
+    </div>
+  </section>
+
+  <section style="padding:5rem 0;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:3rem;">
+        {states.map(state => (
+          <div>
+            <h2 style="font-size:1.1rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.5rem;color:var(--dark);">
+              <a href={`/roofing-services/${state.slug}/`} style="color:var(--red);">{state.name}</a>
+            </h2>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.75rem;">
+              {state.cities.map(city => (
+                <span style="font-size:0.82rem;color:var(--gray);background:var(--light-gray);padding:0.25rem 0.6rem;border-radius:2px;">{city}</span>
+              ))}
+            </div>
+            <a href={`/roofing-services/${state.slug}/`} style="display:inline-block;margin-top:0.75rem;font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--red);">View All {state.name} Cities →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Don't See Your City?</h2>
+      <p>We serve hundreds of communities across the Midwest. Call us to confirm coverage in your area.</p>
+      <div class="btn-group">
+        <a href="tel:8775134946" class="btn btn-red">Call 877-513-4946</a>
+        <a href="/book-inspection/" class="btn btn-outline">Book Free Inspection</a>
+      </div>
+    </div>
+  </section>
+</Layout>

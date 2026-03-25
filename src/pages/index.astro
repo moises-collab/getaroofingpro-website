@@ -1,0 +1,428 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/global.css';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@id": "https://www.getaroofingpro.com/#roofing-contractor",
+    "@type": "RoofingContractor",
+    "name": "Best Roofing Pros",
+    "url": "https://www.getaroofingpro.com",
+    "telephone": "+18775134946",
+    "email": "info@getaroofingpro.com",
+    "foundingDate": "2005",
+    "description": "Storm damage roof repair & replacement across the Midwest. Licensed, bonded & fully insured since 2005. GAF Master Elite Partner.",
+    "logo": "https://d2xsxph8kpxj0f.cloudfront.net/310519663270322149/VBiZvreWjoGYt8znpHnpF8/logo_6bd2226d.png",
+    "image": "https://d2xsxph8kpxj0f.cloudfront.net/310519663270322149/VBiZvreWjoGYt8znpHnpF8/hero-roofing-7MPyaaRB2wp4XSexmRNVdr.webp",
+    "priceRange": "$$",
+    "numberOfEmployees": { "@type": "QuantitativeValue", "value": 50 },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 Chesterfield Business Pkwy #200",
+      "addressLocality": "Chesterfield",
+      "addressRegion": "MO",
+      "postalCode": "63005",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 38.627, "longitude": -90.1994 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "08:00", "closes": "17:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "850", "bestRating": "5", "worstRating": "1" },
+    "areaServed": [
+      { "@type": "State", "name": "Missouri" }, { "@type": "State", "name": "Illinois" },
+      { "@type": "State", "name": "Kansas" }, { "@type": "State", "name": "Wisconsin" },
+      { "@type": "State", "name": "Iowa" }, { "@type": "State", "name": "Nebraska" },
+      { "@type": "State", "name": "Minnesota" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How much does a roof replacement cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most homeowners pay little to nothing out of pocket when storm damage is involved. Your insurance covers the replacement cost value (RCV). We work directly with your insurer to maximize your claim." } },
+      { "@type": "Question", "name": "Do you offer free roof inspections?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — 100% free, no-obligation inspections by licensed professionals. We'll assess storm, hail, or wind damage and tell you honestly whether your roof qualifies for an insurance claim." } },
+      { "@type": "Question", "name": "Can you help with roof insurance claims?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Insurance claim assistance is our specialty. We've helped 8,500+ homeowners navigate the process, and 98% of our claims are approved. We meet your adjuster on-site." } },
+      { "@type": "Question", "name": "How long does a roof replacement take?", "acceptedAnswer": { "@type": "Answer", "text": "Most residential roof replacements are completed in 1–2 days. We schedule efficiently and our crews work quickly without cutting corners on quality." } },
+      { "@type": "Question", "name": "Is Best Roofing Pros licensed and insured?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We are fully licensed, bonded, and insured in every state we operate. We are also a GAF Certified Master Elite Partner — a distinction held by fewer than 2% of roofing contractors." } },
+      { "@type": "Question", "name": "What areas do you serve?", "acceptedAnswer": { "@type": "Answer", "text": "We serve homeowners across the Midwest with offices in Missouri, Illinois, Kansas, Wisconsin, Minnesota, Iowa, and Nebraska." } },
+      { "@type": "Question", "name": "Does homeowner's insurance cover roof replacement?", "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes — if the damage was caused by a storm, hail, or wind event. We help you determine if your damage qualifies and guide you through the entire claim process." } },
+      { "@type": "Question", "name": "What roofing materials do you use?", "acceptedAnswer": { "@type": "Answer", "text": "We use premium materials from GAF, Owens Corning, and CertainTeed — the top manufacturers in the industry. All materials come with manufacturer warranties." } }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Best Roofing Pros | Storm Damage Roof Repair & Replacement"
+  description="Expert storm damage roof repair and replacement across the Midwest. Free inspections, insurance claim help, and GAF-certified installation. 98% claims approved. Call 877-513-4946."
+  canonical="https://www.getaroofingpro.com/"
+>
+  <!-- Schema Markup -->
+  {schema.map(s => (
+    <script type="application/ld+json" set:html={JSON.stringify(s)} />
+  ))}
+
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="trust-strip-inner">
+      <span class="trust-item">GAF Master Elite Partner</span>
+      <span class="trust-item">Licensed &amp; Bonded</span>
+      <span class="trust-item">4.9★ Google Rating</span>
+      <span class="trust-item">1–2 Day Installation</span>
+      <span class="trust-item">98% Claims Approved</span>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img
+      src="https://d2xsxph8kpxj0f.cloudfront.net/310519663270322149/VBiZvreWjoGYt8znpHnpF8/hero-roofing-7MPyaaRB2wp4XSexmRNVdr.webp"
+      alt="Indianapolis roofing contractor repairing storm-damaged roof"
+      class="hero-bg"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+    />
+    <div class="hero-content">
+      <div class="hero-badge">GAF Certified Master Elite Partner</div>
+      <h1>Storm Damage<br/>Roof Repair<br/>&amp; Replacement</h1>
+      <p class="hero-sub">Licensed, bonded &amp; fully insured. We handle your entire roof replacement — from free inspection to insurance claim to installation. You pay little to nothing out of pocket.</p>
+      <div class="hero-buttons">
+        <a href="tel:8775134946" class="btn btn-red">Call 877-513-4946</a>
+        <a href="/book-inspection/" class="btn btn-outline">Free Inspection</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>4.9 / 5</strong> From 850+ Reviews</div>
+        <div class="hero-stat"><strong>8,500+</strong> Homeowners Served</div>
+        <div class="hero-stat"><strong>98%</strong> Claims Approved</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Row -->
+  <div class="stats-row">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">8,500+</div>
+        <div class="stat-label">Roofs Replaced</div>
+        <div class="stat-sub">Since 2005</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Claims Approved</div>
+        <div class="stat-sub">Insurance success rate</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">20+</div>
+        <div class="stat-label">Years in Business</div>
+        <div class="stat-sub">Midwest trusted</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Your Roof, Handled.</h2>
+      <p style="color:var(--gray);margin-top:0.75rem;font-size:1rem;">Getting a new roof through insurance is simpler than you think. Here's our proven 4-step process.</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Free Inspection</h3>
+          <p>Our licensed inspector examines your roof for storm, hail, and wind damage — completely free with no obligation.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>File Your Claim</h3>
+          <p>We help you file your insurance claim and document all damage. We've handled 3,200+ claims successfully.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>Claim Approved</h3>
+          <p>98% of our claims are approved. We meet your adjuster on-site and fight for every dollar you're owed.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h3>New Roof Installed</h3>
+          <p>Premium materials installed in 1–2 days by our certified crew. You pay little to nothing out of pocket.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-label" style="color:#888;">Our Roofing Services</div>
+      <h2 class="section-title white">Our Roofing Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663270322149/VBiZvreWjoGYt8znpHnpF8/inspector-homeowner-FZvieJqr9sVD5WYz7gkkgP.webp" alt="Storm damage roof repair inspection" class="service-card-img" loading="lazy" width="400" height="180" />
+          <h3>Storm Damage Repair</h3>
+          <p>Wind, hail, and flying debris can compromise your roof's integrity. We inspect, document, and repair storm damage — with insurance claim support.</p>
+          <a href="/services/storm-damage/" class="learn-more">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663270322149/VBiZvreWjoGYt8znpHnpF8/new-roof-complete-ekPojTpPZZjbAPJSKf5Scd.webp" alt="Complete roof replacement" class="service-card-img" loading="lazy" width="400" height="180" />
+          <h3>Roof Replacement</h3>
+          <p>When repair isn't enough, we replace your roof with premium materials in 1–2 days. Insurance-covered in most storm damage cases.</p>
+          <a href="/services/roof-replacement/" class="learn-more">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663270322149/VBiZvreWjoGYt8znpHnpF8/hail-damage-AXSf2mVjPea6GEKWgVdjAo.webp" alt="Hail damage roof repair" class="service-card-img" loading="lazy" width="400" height="180" />
+          <h3>Hail Damage Repair</h3>
+          <p>Hail damage isn't always visible. Our inspectors know exactly what insurance adjusters look for — and we document it all.</p>
+          <a href="/services/hail-damage/" class="learn-more">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <h3>Roof Leak Repair</h3>
+          <p>Same-day emergency response available. We identify the source, stop the leak, and assess insurance coverage — fast.</p>
+          <a href="/services/roof-leak-repair/" class="learn-more">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <h3>Insurance Claim Help</h3>
+          <p>98% claim approval rate. We handle everything from documentation to adjuster meetings so you don't have to.</p>
+          <a href="/services/insurance-claims/" class="learn-more">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <h3>Free Roof Inspections</h3>
+          <p>100% free, no obligation. Our licensed inspectors give you an honest assessment — not a sales pitch.</p>
+          <a href="/services/free-inspections/" class="learn-more">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">Why 8,500+ Homeowners<br/>Trust Best Roofing Pros</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <h3>GAF Master Elite Certified</h3>
+          <p>Fewer than 3% of all US roofing contractors earn this distinction. It means stricter training, better materials, and a Lifetime Roofing System warranty that most contractors can't offer.</p>
+        </div>
+        <div class="why-card">
+          <h3>98% Claim Approval Rate</h3>
+          <p>We've processed 3,200+ insurance claims. We know exactly how to document damage, meet adjusters, and appeal denials — so your claim gets approved.</p>
+        </div>
+        <div class="why-card">
+          <h3>You Pay Little to Nothing</h3>
+          <p>For storm and hail damage, your insurance covers the full replacement cost. We handle the entire claims process so most homeowners pay only their deductible — or less.</p>
+        </div>
+        <div class="why-card">
+          <h3>1–2 Day Installation</h3>
+          <p>Our certified crews complete most residential replacements in a single day. We work efficiently without cutting corners on materials or workmanship.</p>
+        </div>
+        <div class="why-card">
+          <h3>20+ Years in Business</h3>
+          <p>Founded in 2005, we've been protecting Midwest homes for over two decades. We're not a storm-chaser — we're a permanent, local business with a reputation to protect.</p>
+        </div>
+        <div class="why-card">
+          <h3>Licensed, Bonded &amp; Insured</h3>
+          <p>Fully licensed in every state we operate. Every crew member is covered under our comprehensive liability and workers' compensation insurance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-label">Customer Reviews</div>
+      <h2 class="section-title">What Homeowners Say</h2>
+      <p style="color:var(--gray);margin-top:0.5rem;">Real homeowners. Real results. 850+ verified Google reviews.</p>
+      <div class="reviews-grid" style="margin-top:2.5rem;">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"After the hailstorm in April, I called Best Roofing Pros and they came out the next day. They handled everything with my insurance — I didn't have to do a thing. New roof was installed in one day."</p>
+          <div class="review-author">
+            <div class="review-avatar">MB</div>
+            <div>
+              <div class="review-name">Mark Brennan</div>
+              <div class="review-location">Chesterfield, MO</div>
+              <div class="review-date">January 2026 · Google</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"My insurance initially denied the claim. Best Roofing Pros appealed it and got it approved. The whole team was professional and kept me informed every step of the way."</p>
+          <div class="review-author">
+            <div class="review-avatar">SK</div>
+            <div>
+              <div class="review-name">Sandra Kowalski</div>
+              <div class="review-location">Milwaukee, WI</div>
+              <div class="review-date">January 2026 · Google</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"They got Liberty Mutual to cover the gutters and fascia too — things I didn't even know were damaged. Professional from start to finish."</p>
+          <div class="review-author">
+            <div class="review-avatar">DO</div>
+            <div>
+              <div class="review-name">David Okafor</div>
+              <div class="review-location">Naperville, IL</div>
+              <div class="review-date">December 2025 · Google</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Locations -->
+  <section class="locations-section" id="locations">
+    <div class="container">
+      <div class="section-label" style="color:#888;">Our Locations</div>
+      <h2 class="section-title white">Our Locations</h2>
+      <div class="locations-grid">
+        <div class="location-card">
+          <h3>Missouri</h3>
+          <a href="/roofing-services/missouri/">View Cities →</a>
+        </div>
+        <div class="location-card">
+          <h3>Illinois</h3>
+          <a href="/roofing-services/illinois/">View Cities →</a>
+        </div>
+        <div class="location-card">
+          <h3>Kansas</h3>
+          <a href="/roofing-services/kansas/">View Cities →</a>
+        </div>
+        <div class="location-card">
+          <h3>Wisconsin</h3>
+          <a href="/roofing-services/wisconsin/">View Cities →</a>
+        </div>
+        <div class="location-card">
+          <h3>Minnesota</h3>
+          <a href="/roofing-services/minnesota/">View Cities →</a>
+        </div>
+        <div class="location-card">
+          <h3>Iowa</h3>
+          <a href="/roofing-services/iowa/">View Cities →</a>
+        </div>
+        <div class="location-card">
+          <h3>Nebraska</h3>
+          <a href="/roofing-services/nebraska/">View Cities →</a>
+        </div>
+        <div class="location-card" style="display:flex;align-items:center;">
+          <a href="/service-areas/" style="color:var(--red);font-weight:700;font-size:0.85rem;letter-spacing:0.06em;text-transform:uppercase;">View All Areas →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-label">Frequently Asked Questions</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>How much does a roof replacement cost?</h3>
+          <p>Most homeowners pay little to nothing out of pocket when storm damage is involved. Your insurance covers the replacement cost value (RCV). We work directly with your insurer to maximize your claim.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you offer free roof inspections?</h3>
+          <p>Yes — 100% free, no-obligation inspections by licensed professionals. We'll assess storm, hail, or wind damage and tell you honestly whether your roof qualifies for an insurance claim.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can you help with roof insurance claims?</h3>
+          <p>Absolutely. Insurance claim assistance is our specialty. We've helped 8,500+ homeowners navigate the process, and 98% of our claims are approved. We meet your adjuster on-site.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How long does a roof replacement take?</h3>
+          <p>Most residential roof replacements are completed in 1–2 days. We schedule efficiently and our crews work quickly without cutting corners on quality.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is Best Roofing Pros licensed and insured?</h3>
+          <p>Yes. We are fully licensed, bonded, and insured in every state we operate. We are also a GAF Certified Master Elite Partner — a distinction held by fewer than 2% of roofing contractors.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does homeowner's insurance cover roof replacement?</h3>
+          <p>In most cases, yes — if the damage was caused by a storm, hail, or wind event. We help you determine if your damage qualifies and guide you through the entire claim process.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What roofing materials do you use?</h3>
+          <p>We use premium materials from GAF, Owens Corning, and CertainTeed — the top manufacturers in the industry. All materials come with manufacturer warranties.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How quickly can you respond after a storm?</h3>
+          <p>We offer emergency response and can typically inspect a roof within 24–48 hours of a storm event. We also provide emergency tarping to prevent further damage while your claim is processed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Financing -->
+  <section class="financing-section" id="financing">
+    <div class="container">
+      <div class="financing-inner">
+        <div>
+          <div class="section-label" style="color:rgba(255,255,255,0.6);">Options Available</div>
+          <h2 class="section-title white">Financing<br/>Available</h2>
+          <p>Can't wait for the insurance process? We offer flexible financing options so you can protect your home now and pay over time.</p>
+          <a href="/contact/" class="btn btn-dark">Learn About Financing</a>
+        </div>
+        <div>
+          <div class="contact-form-wrap">
+            <h3 style="font-size:1rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:1.5rem;">Get Your Free Roof Inspection</h3>
+            <form name="inspection-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="inspection-request" />
+              <input type="hidden" name="bot-field" />
+              <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service...</option>
+                  <option>Storm Damage Inspection</option>
+                  <option>Hail Damage Inspection</option>
+                  <option>Roof Replacement</option>
+                  <option>Roof Leak Repair</option>
+                  <option>Insurance Claim Help</option>
+                  <option>General Inspection</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Tell Us About Your Roof</label>
+                <textarea id="message" name="message" placeholder="Describe your roof situation..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-red" style="width:100%;">Request Free Inspection</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready for Your Free Roof Inspection?</h2>
+      <p>No obligation. No pressure. Just honest answers from licensed professionals.</p>
+      <div class="btn-group">
+        <a href="tel:8775134946" class="btn btn-red">Call 877-513-4946</a>
+        <a href="/book-inspection/" class="btn btn-outline">Schedule Online</a>
+      </div>
+    </div>
+  </section>
+</Layout>
