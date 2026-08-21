@@ -8,7 +8,4 @@ Disallow: /cgi-bin/
 Disallow: /*.json$
 
 # Sitemaps
-Sitemap: https://getaroofingpro.com/sitemap.xml
-
-# Crawl-delay for bots
-Crawl-delay: 1
+Sitemap: https://www.getaroofingpro.com/sitemap.xml
